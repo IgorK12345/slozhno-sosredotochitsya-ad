@@ -1,5 +1,36 @@
-/* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
-
-.page {
-  /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
-}
+.page { background: var(--background) var(--image) center / cover fixed no-repeat; color: var(--text); font: 18px/1.3 "IBM Plex mono", monospace; }
+.header, .footer { position: relative; min-block-size: 668px; block-size: 100vh; padding: var(--gap); display: grid; }
+.header { grid-template-rows: 1fr min-content 1fr; align-items: center; }
+.decorated-zone::before, .decorated-zone::after { content: ""; position: absolute; inline-size: 25px; block-size: 25px; color: var(--control); }
+.decorated-zone::before { inset-block-start: var(--gap); inset-inline-end: var(--gap); border-block-start: 1px solid; border-inline-end: 1px solid; }
+.decorated-zone::after { inset-block-end: var(--gap); inset-inline-start: var(--gap); border-block-end: 1px solid; border-inline-start: 1px solid; }
+.header__rec { position: absolute; inset-block-start: var(--gap); inset-inline-end: calc(var(--gap) + 9px); color: var(--control); line-height: 25px; }
+.header__rec::after { content: ""; display: inline-block; inline-size: 9px; block-size: 9px; margin-inline-start: 10px; border-radius: 50%; background: currentColor; box-shadow: 0 0 4px 2px currentColor; vertical-align: middle; }
+.header__theme-menu { justify-self: end; }
+.header__theme-menu-list { display: flex; flex-direction: column; gap: 10px; }
+.header__theme-menu-button { min-inline-size: 70px; padding: 1px 13px; border: 1px solid transparent; background: transparent; color: var(--control); line-height: 22px; text-transform: lowercase; cursor: pointer; }
+.header__theme-menu-button_active { border-color: currentColor; pointer-events: none; }
+.header__theme-menu-button:hover { border-color: var(--hover); }
+.header__theme-menu-button:focus { outline: none; }
+.header__theme-menu-button:focus-visible { border-block-end-color: currentColor; }
+.page-title { color: var(--heading); font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem); line-height: .825; font-weight: bold; }
+.header__title { text-shadow: 4px 4px 0 var(--accent); }
+.header__description { align-self: center; font-weight: bold; }
+.title-decor { background: var(--accent); color: var(--decor-text); font-size: 18px; line-height: 1.3; font-weight: bold; }
+.content { display: grid; gap: 50px; margin: 40px var(--gap); }
+.section { display: grid; gap: 20px; }
+.section__title { color: var(--section-title); font-size: 18px; line-height: 1.3; }
+.cards { display: grid; gap: 20px; }
+.card { display: grid; gap: 10px; }
+.card__subtitle { font-weight: normal; }
+.card a { text-decoration: none; text-shadow: 2px 2px 0 var(--accent); }
+.card a:hover { border-block-end: 1px solid currentColor; }
+.card a:focus { outline: none; }
+.card a:focus-visible { outline: 1px solid currentColor; }
+.gallery { display: grid; gap: 10px; }
+.gallery__images { display: grid; gap: 10px; }
+.gallery img { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; }
+.footer { place-items: center; }
+.footer__title { text-shadow: 2px 2px 0 var(--accent); }
+@media (min-width: 768px) { :root { --gap: 20px; } .header, .footer { min-block-size: 1024px; } .page-title { font-size: clamp(7.5rem, .5625rem + 14.4531vw, 9.8125rem); } .header__title { margin-inline-start: calc(-1 * var(--gap)); } .header__description { inline-size: 50%; justify-self: end; } .content { gap: 80px; margin-block: 60px; } .section_split { grid-template-columns: 1fr 2fr; } .section_causes .section__title { inline-size: calc((100% - 40px) / 3); } .gallery, .gallery__images { gap: 20px; } .gallery__images { grid-template-columns: repeat(3, 1fr); } .gallery img:nth-child(1) { grid-column: span 2; } .gallery img:nth-child(2) { grid-row: span 2; } .gallery img:nth-child(3) { grid-row: span 2; } .gallery img:nth-child(5) { grid-column: span 2; } }
+@media (min-width: 1024px) { .header, .footer { min-block-size: 768px; } .header__theme-menu { align-self: start; justify-self: center; } .header__theme-menu-list { flex-direction: row; } .cards_causes { grid-template-columns: repeat(3, 1fr); } }
