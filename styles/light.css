@@ -1,3 +1,43 @@
-:root.theme-light { --background: #fff1f7; --image: url(../images/cover-image-light.png); --accent: #ff8dcb; --heading: #ffc2e6; --text: #353430; --decor-text: #353430; --section-title: #353430; --control: #353430; --hover: rgba(50,49,45,.4); }
-.theme-light .header__rec { display: none; }
-@media (prefers-color-scheme: light) { :root:not(.theme-dark):not(.theme-light) { --background: #fff1f7; --image: url(../images/cover-image-light.png); --accent: #ff8dcb; --heading: #ffc2e6; --text: #353430; --decor-text: #353430; --section-title: #353430; --control: #353430; --hover: rgba(50,49,45,.4); } :root:not(.theme-dark):not(.theme-light) .header__rec, :root.theme-auto .header__rec { display:none; } :root.theme-auto { --background: #fff1f7; --image: url(../images/cover-image-light.png); --accent: #ff8dcb; --heading: #ffc2e6; --text: #353430; --decor-text: #353430; --section-title: #353430; --control: #353430; --hover: rgba(50,49,45,.4); } }
+:root.theme-light {
+  --background: #fff1f7;
+  --image: url(../images/cover-image-light.png);
+  --accent: #ff8dcb;
+  --heading: #ffc2e6;
+  --text: #353430;
+  --decor-text: #353430;
+  --section-title: #353430;
+  --control: #353430;
+  --hover: rgba(50,49,45,.4);
+}
+
+.theme-light .header__rec {
+  display: none;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not(.theme-dark):not(.theme-light) {
+    --background: #fff1f7;
+    --image: url(../images/cover-image-light.png);
+    --accent: #ff8dcb;
+    --heading: #ffc2e6;
+    --text: #353430;
+    --decor-text: #353430;
+    --section-title: #353430;
+    --control: #353430;
+    --hover: rgba(50,49,45,.4);
+  }
+  :root:not(.theme-dark):not(.theme-light) .header__rec, :root.theme-auto .header__rec {
+    display:none;
+  }
+  :root.theme-auto {
+    --background: #fff1f7;
+    --image: url(../images/cover-image-light.png);
+    --accent: #ff8dcb;
+    --heading: #ffc2e6;
+    --text: #353430;
+    --decor-text: #353430;
+    --section-title: #353430;
+    --control: #353430;
+    --hover: rgba(50,49,45,.4);
+  }
+}

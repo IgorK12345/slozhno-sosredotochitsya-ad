@@ -1,1 +1,11 @@
-:root.theme-dark { --background: #000028; --image: url(../images/cover-image-dark.png); --accent: #ff0070; --heading: #db00ff; --text: #f1b2ce; --decor-text: #000028; --section-title: #ff0070; --control: #ff0070; --hover: rgba(255,0,112,.4); }
+:root.theme-dark {
+  --background: #000028;
+  --image: url(../images/cover-image-dark.png);
+  --accent: #ff0070;
+  --heading: #db00ff;
+  --text: #f1b2ce;
+  --decor-text: #000028;
+  --section-title: #ff0070;
+  --control: #ff0070;
+  --hover: rgba(255,0,112,.4);
+}
